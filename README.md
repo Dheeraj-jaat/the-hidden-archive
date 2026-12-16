@@ -20,3 +20,7 @@ Then visit `http://localhost:8080`.
 4. Explore the evidence-led archive by filtering, searching, and opening orbiting dossiers.
 
 Progress is stored in `localStorage`. Use **Reset trace** in the archive to restart.
+
+## Maintainer
+
+Hosted and maintained at [Dheeraj-jaat/the-hidden-archive](https://github.com/Dheeraj-jaat/the-hidden-archive).
